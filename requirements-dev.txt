@@ -1,0 +1,2 @@
+# Read-only tests of the exported Excel workbook; core data generator is stdlib.
+openpyxl>=3.1,<4

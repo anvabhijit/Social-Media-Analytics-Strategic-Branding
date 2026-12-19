@@ -1,0 +1,574 @@
+{
+  "synthetic": true,
+  "start": "2024-06-03",
+  "end": "2025-05-18",
+  "audit": {
+    "raw_posts": 302,
+    "exact_duplicate_posts": 1,
+    "invalid_metric_posts": 1,
+    "clean_posts": 300,
+    "duplicate_hashtag_tokens_removed": 1,
+    "zero_impression_posts": 1,
+    "platform_week_records": 200,
+    "campaigns": 4,
+    "unique_post_hashtag_pairs": 598
+  },
+  "overall": {
+    "posts": 300,
+    "impressions": 6080808,
+    "engagements": 237112,
+    "engagement_rate": 0.038993502179315645,
+    "clicks": 151409,
+    "ctr": 0.024899487041853647
+  },
+  "platforms": [
+    {
+      "platform": "Facebook",
+      "posts": 68,
+      "impressions": 1509035,
+      "engagements": 51190,
+      "engagement_rate": 0.03392234109878167,
+      "clicks": 36743,
+      "ctr": 0.024348673158674252
+    },
+    {
+      "platform": "Instagram",
+      "posts": 71,
+      "impressions": 1277453,
+      "engagements": 55826,
+      "engagement_rate": 0.04370102070291432,
+      "clicks": 35702,
+      "ctr": 0.027947799253671173
+    },
+    {
+      "platform": "Twitter",
+      "posts": 78,
+      "impressions": 1597888,
+      "engagements": 57925,
+      "engagement_rate": 0.03625097628870109,
+      "clicks": 38552,
+      "ctr": 0.024126847438618978
+    },
+    {
+      "platform": "YouTube",
+      "posts": 83,
+      "impressions": 1696432,
+      "engagements": 72171,
+      "engagement_rate": 0.04254281928188103,
+      "clicks": 40412,
+      "ctr": 0.02382176238128024
+    }
+  ],
+  "content_types": [
+    {
+      "content_type": "Image",
+      "posts": 48,
+      "impressions": 1002070,
+      "engagements": 34703,
+      "engagement_rate": 0.03463131318171385,
+      "clicks": 23072,
+      "ctr": 0.023024339616992826
+    },
+    {
+      "content_type": "Carousel",
+      "posts": 55,
+      "impressions": 1175571,
+      "engagements": 51469,
+      "engagement_rate": 0.0437821280041784,
+      "clicks": 28010,
+      "ctr": 0.023826719100760396
+    },
+    {
+      "content_type": "Reel",
+      "posts": 43,
+      "impressions": 872525,
+      "engagements": 44980,
+      "engagement_rate": 0.05155153147474285,
+      "clicks": 19176,
+      "ctr": 0.021977593765221626
+    },
+    {
+      "content_type": "Story",
+      "posts": 50,
+      "impressions": 966678,
+      "engagements": 29837,
+      "engagement_rate": 0.03086550019758389,
+      "clicks": 26430,
+      "ctr": 0.027341058760000744
+    },
+    {
+      "content_type": "Video",
+      "posts": 44,
+      "impressions": 875763,
+      "engagements": 47870,
+      "engagement_rate": 0.05466090711756491,
+      "clicks": 21847,
+      "ctr": 0.024946246872726983
+    },
+    {
+      "content_type": "Text",
+      "posts": 60,
+      "impressions": 1188201,
+      "engagements": 28253,
+      "engagement_rate": 0.023777963492708724,
+      "clicks": 32874,
+      "ctr": 0.027667036132775515
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign": "Product Preview",
+      "budget": 9000,
+      "posts": 29,
+      "impressions": 616334,
+      "engagements": 22094,
+      "engagement_rate": 0.03584744635214024,
+      "clicks": 16479,
+      "ctr": 0.02673712629840314,
+      "engagement_per_budget": 2.4548888888888887,
+      "clicks_per_budget": 1.831
+    },
+    {
+      "campaign": "Clean Mobility",
+      "budget": 12000,
+      "posts": 25,
+      "impressions": 463219,
+      "engagements": 17430,
+      "engagement_rate": 0.037627990216290784,
+      "clicks": 13463,
+      "ctr": 0.029064006441877385,
+      "engagement_per_budget": 1.4525,
+      "clicks_per_budget": 1.1219166666666667
+    },
+    {
+      "campaign": "Customer Stories",
+      "budget": 6500,
+      "posts": 38,
+      "impressions": 740739,
+      "engagements": 27571,
+      "engagement_rate": 0.037220937469203054,
+      "clicks": 18173,
+      "ctr": 0.024533607653977985,
+      "engagement_per_budget": 4.241692307692308,
+      "clicks_per_budget": 2.7958461538461536
+    },
+    {
+      "campaign": "Innovation Week",
+      "budget": 10500,
+      "posts": 36,
+      "impressions": 725036,
+      "engagements": 31741,
+      "engagement_rate": 0.04377851582542108,
+      "clicks": 16769,
+      "ctr": 0.023128506722424818,
+      "engagement_per_budget": 3.022952380952381,
+      "clicks_per_budget": 1.597047619047619
+    }
+  ],
+  "hashtags": [
+    {
+      "hashtag": "#behindthescenes",
+      "posts": 80,
+      "impressions": 1703445,
+      "engagements": 69000,
+      "engagement_rate": 0.040506150770937714,
+      "clicks": 44805,
+      "ctr": 0.026302580946258904,
+      "mean_engagement": 862.5
+    },
+    {
+      "hashtag": "#community",
+      "posts": 70,
+      "impressions": 1469516,
+      "engagements": 59196,
+      "engagement_rate": 0.0402826508864143,
+      "clicks": 35993,
+      "ctr": 0.024493098407911175,
+      "mean_engagement": 845.6571428571428
+    },
+    {
+      "hashtag": "#design",
+      "posts": 83,
+      "impressions": 1731772,
+      "engagements": 66212,
+      "engagement_rate": 0.03823367048318139,
+      "clicks": 43558,
+      "ctr": 0.025152271777116156,
+      "mean_engagement": 797.7349397590361
+    },
+    {
+      "hashtag": "#evtechnology",
+      "posts": 65,
+      "impressions": 1366356,
+      "engagements": 48063,
+      "engagement_rate": 0.0351760448960593,
+      "clicks": 33683,
+      "ctr": 0.02465170131356689,
+      "mean_engagement": 739.4307692307692
+    },
+    {
+      "hashtag": "#innovation",
+      "posts": 66,
+      "impressions": 1254364,
+      "engagements": 49340,
+      "engagement_rate": 0.03933467478339621,
+      "clicks": 30864,
+      "ctr": 0.02460529798367938,
+      "mean_engagement": 747.5757575757576
+    },
+    {
+      "hashtag": "#launch",
+      "posts": 73,
+      "impressions": 1352155,
+      "engagements": 52348,
+      "engagement_rate": 0.03871449648893803,
+      "clicks": 27710,
+      "ctr": 0.02049321268641539,
+      "mean_engagement": 717.0958904109589
+    },
+    {
+      "hashtag": "#productdemo",
+      "posts": 80,
+      "impressions": 1685468,
+      "engagements": 60287,
+      "engagement_rate": 0.03576870044403097,
+      "clicks": 43169,
+      "ctr": 0.02561247083895986,
+      "mean_engagement": 753.5875
+    },
+    {
+      "hashtag": "#sustainability",
+      "posts": 81,
+      "impressions": 1635427,
+      "engagements": 63385,
+      "engagement_rate": 0.03875746211845591,
+      "clicks": 42430,
+      "ctr": 0.025944294670443867,
+      "mean_engagement": 782.5308641975308
+    }
+  ],
+  "weekly": [
+    {
+      "week": "2024-06-03",
+      "new": 2579,
+      "unfollows": 727,
+      "spend": 5835
+    },
+    {
+      "week": "2024-06-10",
+      "new": 2292,
+      "unfollows": 871,
+      "spend": 5438
+    },
+    {
+      "week": "2024-06-17",
+      "new": 1550,
+      "unfollows": 558,
+      "spend": 6328
+    },
+    {
+      "week": "2024-06-24",
+      "new": 1444,
+      "unfollows": 857,
+      "spend": 4329
+    },
+    {
+      "week": "2024-07-01",
+      "new": 2500,
+      "unfollows": 572,
+      "spend": 6264
+    },
+    {
+      "week": "2024-07-08",
+      "new": 2841,
+      "unfollows": 871,
+      "spend": 5308
+    },
+    {
+      "week": "2024-07-15",
+      "new": 1683,
+      "unfollows": 577,
+      "spend": 5572
+    },
+    {
+      "week": "2024-07-22",
+      "new": 1737,
+      "unfollows": 796,
+      "spend": 3882
+    },
+    {
+      "week": "2024-07-29",
+      "new": 2131,
+      "unfollows": 949,
+      "spend": 3929
+    },
+    {
+      "week": "2024-08-05",
+      "new": 2892,
+      "unfollows": 867,
+      "spend": 2664
+    },
+    {
+      "week": "2024-08-12",
+      "new": 2078,
+      "unfollows": 453,
+      "spend": 4299
+    },
+    {
+      "week": "2024-08-19",
+      "new": 2524,
+      "unfollows": 811,
+      "spend": 3500
+    },
+    {
+      "week": "2024-08-26",
+      "new": 2461,
+      "unfollows": 803,
+      "spend": 5257
+    },
+    {
+      "week": "2024-09-02",
+      "new": 3043,
+      "unfollows": 794,
+      "spend": 5737
+    },
+    {
+      "week": "2024-09-09",
+      "new": 2023,
+      "unfollows": 632,
+      "spend": 6048
+    },
+    {
+      "week": "2024-09-16",
+      "new": 3053,
+      "unfollows": 1066,
+      "spend": 6026
+    },
+    {
+      "week": "2024-09-23",
+      "new": 2389,
+      "unfollows": 906,
+      "spend": 3853
+    },
+    {
+      "week": "2024-09-30",
+      "new": 2542,
+      "unfollows": 680,
+      "spend": 4659
+    },
+    {
+      "week": "2024-10-07",
+      "new": 3004,
+      "unfollows": 740,
+      "spend": 5545
+    },
+    {
+      "week": "2024-10-14",
+      "new": 2146,
+      "unfollows": 875,
+      "spend": 1790
+    },
+    {
+      "week": "2024-10-21",
+      "new": 2067,
+      "unfollows": 516,
+      "spend": 3518
+    },
+    {
+      "week": "2024-10-28",
+      "new": 2569,
+      "unfollows": 916,
+      "spend": 5650
+    },
+    {
+      "week": "2024-11-04",
+      "new": 2950,
+      "unfollows": 896,
+      "spend": 5771
+    },
+    {
+      "week": "2024-11-11",
+      "new": 2702,
+      "unfollows": 568,
+      "spend": 4373
+    },
+    {
+      "week": "2024-11-18",
+      "new": 1932,
+      "unfollows": 684,
+      "spend": 5633
+    },
+    {
+      "week": "2024-11-25",
+      "new": 2486,
+      "unfollows": 503,
+      "spend": 2602
+    },
+    {
+      "week": "2024-12-02",
+      "new": 2746,
+      "unfollows": 1060,
+      "spend": 6190
+    },
+    {
+      "week": "2024-12-09",
+      "new": 2572,
+      "unfollows": 896,
+      "spend": 4100
+    },
+    {
+      "week": "2024-12-16",
+      "new": 2096,
+      "unfollows": 754,
+      "spend": 3166
+    },
+    {
+      "week": "2024-12-23",
+      "new": 2079,
+      "unfollows": 591,
+      "spend": 4723
+    },
+    {
+      "week": "2024-12-30",
+      "new": 1234,
+      "unfollows": 807,
+      "spend": 4837
+    },
+    {
+      "week": "2025-01-06",
+      "new": 1778,
+      "unfollows": 706,
+      "spend": 3862
+    },
+    {
+      "week": "2025-01-13",
+      "new": 3059,
+      "unfollows": 971,
+      "spend": 5171
+    },
+    {
+      "week": "2025-01-20",
+      "new": 2026,
+      "unfollows": 839,
+      "spend": 4405
+    },
+    {
+      "week": "2025-01-27",
+      "new": 3808,
+      "unfollows": 779,
+      "spend": 5035
+    },
+    {
+      "week": "2025-02-03",
+      "new": 2623,
+      "unfollows": 917,
+      "spend": 4547
+    },
+    {
+      "week": "2025-02-10",
+      "new": 1223,
+      "unfollows": 820,
+      "spend": 4658
+    },
+    {
+      "week": "2025-02-17",
+      "new": 3163,
+      "unfollows": 693,
+      "spend": 5475
+    },
+    {
+      "week": "2025-02-24",
+      "new": 2993,
+      "unfollows": 587,
+      "spend": 4239
+    },
+    {
+      "week": "2025-03-03",
+      "new": 3039,
+      "unfollows": 905,
+      "spend": 5595
+    },
+    {
+      "week": "2025-03-10",
+      "new": 1498,
+      "unfollows": 998,
+      "spend": 4481
+    },
+    {
+      "week": "2025-03-17",
+      "new": 3159,
+      "unfollows": 952,
+      "spend": 2907
+    },
+    {
+      "week": "2025-03-24",
+      "new": 2337,
+      "unfollows": 1113,
+      "spend": 5128
+    },
+    {
+      "week": "2025-03-31",
+      "new": 3465,
+      "unfollows": 872,
+      "spend": 6161
+    },
+    {
+      "week": "2025-04-07",
+      "new": 1925,
+      "unfollows": 868,
+      "spend": 2768
+    },
+    {
+      "week": "2025-04-14",
+      "new": 2119,
+      "unfollows": 831,
+      "spend": 5917
+    },
+    {
+      "week": "2025-04-21",
+      "new": 3337,
+      "unfollows": 839,
+      "spend": 4985
+    },
+    {
+      "week": "2025-04-28",
+      "new": 1851,
+      "unfollows": 870,
+      "spend": 4657
+    },
+    {
+      "week": "2025-05-05",
+      "new": 1833,
+      "unfollows": 601,
+      "spend": 5561
+    },
+    {
+      "week": "2025-05-12",
+      "new": 3427,
+      "unfollows": 918,
+      "spend": 5472
+    }
+  ],
+  "new_followers": 121008,
+  "unfollows": 39675,
+  "net_followers": 81333,
+  "peak_week": {
+    "week": "2025-01-27",
+    "new": 3808,
+    "unfollows": 779,
+    "spend": 5035
+  },
+  "weekly_spend_new_followers_r2": 0.03217318521444842,
+  "top10": [
+    "P0290",
+    "P0175",
+    "P0151",
+    "P0057",
+    "P0212",
+    "P0222",
+    "P0147",
+    "P0035",
+    "P0022",
+    "P0063"
+  ]
+}
